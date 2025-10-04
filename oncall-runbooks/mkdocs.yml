@@ -1,0 +1,9 @@
+site_name: On-Call Runbooks
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Runbooks:
+      - Restart a Service: restart-service.md
+      - Disk Space Issue: disk-space.md
