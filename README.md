@@ -24,3 +24,14 @@ Built locally with:
 ```bash
 mkdocs build
 mkdocs gh-deploy
+```
+Automatically publishes the latest build to the `gh-pages` branch.
+
+## 🧠 Learning Outcome
+- Understood how DevOps teams structure on-call documentation  
+- Practiced using MkDocs and GitHub Pages  
+- Learned basic Git branching and publishing workflows
+
+---
+
+⭐ *Created by [Pragya Singh](https://github.com/Pragya-Singh01) — aspiring DevOps Engineer.*
