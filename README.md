@@ -5,7 +5,7 @@ A lightweight, production-style **DevOps runbook documentation website** built w
 ## 🌐 Live Site
 🔗 **[View the site here](https://pragya-singh01.github.io/oncall-runbooks/)**
 
-![On-Call Runbook Site Preview](site-preview.png)
+![On-Call Runbook Site Preview](site perview.png)
 
 ## 📄 About the Project
 This project organizes **on-call runbooks** — quick reference guides for resolving common production incidents.  
